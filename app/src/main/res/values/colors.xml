@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors (Indigo Tech Theme) -->
+    <color name="primary_indigo">#1A237E</color>
+    <color name="primary_indigo_dark">#000051</color>
+    <color name="primary_indigo_light">#534BAE</color>
+    <color name="accent_vibrant">#FFAB40</color>
+    <color name="accent_blue">#2979FF</color>
+
+    <!-- Status Colors -->
+    <color name="status_completed">#43A047</color>
+    <color name="status_inprogress">#1E88E5</color>
+    <color name="status_notstarted">#78909C</color>
+    <color name="status_delayed">#E53935</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A237E</color>
+    <color name="text_secondary">#5C6BC0</color>
+    <color name="text_hint">#9FA8DA</color>
+
+    <!-- UI Colors -->
+    <color name="background_light">#F0F2F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#C5CAE9</color>
+
+    <!-- System -->
+    <color name="colorPrimary">#1A237E</color>
+    <color name="colorPrimaryDark">#000051</color>
+    <color name="colorAccent">#FFAB40</color>
+
+    <!-- Deprecated/Mapping for Compatibility -->
+    <color name="primary_green">#1A237E</color>
+    <color name="primary_green_dark">#000051</color>
+    <color name="primary_green_light">#534BAE</color>
+    <color name="accent_orange">#FFAB40</color>
+</resources>
